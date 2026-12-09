@@ -1,5 +1,6 @@
 # GetBloxdSkin
 ![Made with JavaScript](https://img.shields.io/badge/Made%20with-JavaScript-000000?style=plastic&logo=javascript&logoColor=F7DF1E)
+![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=plastic)
 
 Бесплатный API, предоставляющий доступ к скинам игроков из браузерной игры **Bloxd.io**. С помощью этого API вы можете получать и использовать скины игроков в своих проектах.
 
