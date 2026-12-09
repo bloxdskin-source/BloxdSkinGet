@@ -2,15 +2,15 @@
 ![Made with JavaScript](https://img.shields.io/badge/Made%20with-JavaScript-000000?style=plastic&logo=javascript&logoColor=F7DF1E)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=plastic)
 
-Бесплатный API, предоставляющий доступ к скинам игроков из браузерной игры **Bloxd.io**. С помощью этого API вы можете получать и использовать скины игроков в своих проектах.
+A free API that provides access to player skins from the browser game **Bloxd.io**. With this API, you can retrieve and use player skins in your own projects.
 
-## Возможности
-Наш API позволяет:
-* Получить JSON-конфигурацию скина игрока;
-* Создать развертку (текстуру) скина для 3D-модели;
-* Сгенерировать готовое изображение лица (головы) игрока.
+## Features
+Our API allows you to:
+* Get the JSON configuration of a player's skin;
+* Create a UV map (texture) of a skin for a 3D model;
+* Generate a ready-to-use image of a player's face (head).
 
-### Пример JSON-ответа
+### Example JSON Response
 ```json
 {
   "name": "YT__ERR0R9999K__YT",
@@ -30,61 +30,61 @@
 }
 ```
 
-### Примеры изображений
-* **Текстура игрока (Raw):**  
+### Example Images
+* **Player Texture (Raw):**  
   ![Player Texture](photo/player_texture.png "Player Texture")
-* **Изображение лица игрока (Base64):**  
+* **Player Face Image (Base64):**  
   ![Player Picture](photo/player_picture.png "Player Picture")
 
 ---
 
-## Как использовать
+## How to Use
 
-### 1. Подключение библиотеки
-Добавьте тег `<script>` в `<head>` вашего HTML-документа:
+### 1. Include the Library
+Add the `<script>` tag to the `<head>` of your HTML document:
 ```html
 <script src="https://bloxdskin-source.github.io/BloxdSkinGet/GetBloxdSkin.js"></script>
 ```
 
-Или подключите скрипт динамически через JavaScript:
+Or load the script dynamically via JavaScript:
 ```javascript
 const script = document.createElement('script');
 script.src = 'https://bloxdskin-source.github.io/BloxdSkinGet/GetBloxdSkin.js';
 document.head.appendChild(script);
 ```
 
-### 2. Примеры вызовов функций
+### 2. Function Call Examples
 
-**Получение конфигурации скина (JSON):**
+**Get skin configuration (JSON):**
 ```javascript
 /**
- * GetBloxdSkin.getSkin(nickName, callback) — получает конфигурацию скина игрока.
- * @param {string} nickName - Никнейм игрока.
- * @param {function} callback - Функция обратного вызова с результатом от API.
+ * GetBloxdSkin.getSkin(nickName, callback) — gets the player's skin configuration.
+ * @param {string} nickName - The player's nickname.
+ * @param {function} callback - Callback function with the API result.
  */
 GetBloxdSkin.getSkin('YT__ERR0R9999K__YT', data => {
   console.log(data);
 });
 ```
 
-**Создание текстуры для 3D-модели:**
+**Create a texture for a 3D model:**
 ```javascript
 /**
- * GetBloxdSkin.getSkinRaw(nickName, callback) — создает текстуру для 3D-модели скина.
- * @param {string} nickName - Никнейм игрока.
- * @param {function} callback - Функция обратного вызова, принимающая текстуру.
+ * GetBloxdSkin.getSkinRaw(nickName, callback) — creates a texture for a 3D skin model.
+ * @param {string} nickName - The player's nickname.
+ * @param {function} callback - Callback function that receives the texture.
  */
 GetBloxdSkin.getSkinRaw('YT__ERR0R9999K__YT', texture => {
   document.querySelector('img').src = texture;
 });
 ```
 
-**Получение готового изображения лица:**
+**Get a ready-to-use face image:**
 ```javascript
 /**
- * GetBloxdSkin.getSkinBase64(nickName, callback) — возвращает готовое изображение лица игрока в формате Base64.
- * @param {string} nickName - Никнейм игрока.
- * @param {function} callback - Функция обратного вызова, принимающая изображение.
+ * GetBloxdSkin.getSkinBase64(nickName, callback) — returns a ready-to-use image of the player's face in Base64 format.
+ * @param {string} nickName - The player's nickname.
+ * @param {function} callback - Callback function that receives the image.
  */
 GetBloxdSkin.getSkinBase64('YT__ERR0R9999K__YT', picture => {
   document.querySelector('img').src = picture;
@@ -93,9 +93,9 @@ GetBloxdSkin.getSkinBase64('YT__ERR0R9999K__YT', picture => {
 
 ---
 
-## Использование кода
-Перед использованием кода ознакомьтесь с условиями лицензии: проект распространяется под лицензией [MIT](LICENSE).
+## Code Usage
+Before using the code, please review the license terms: the project is distributed under the [MIT](LICENSE) license.
 
-## Авторы (Credits)
-* **ERR0R9999K** — разработчик / владелец
-* **FREERANKSCLIENT©** — совладелец
+## Credits
+* **ERR0R9999K** — Developer / Owner
+* **FREERANKSCLIENT©** — Co-owner
